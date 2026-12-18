@@ -10,4 +10,4 @@ Plain HTML and CSS, no build step. GitHub Pages publishes the `main` branch as i
 - `assets/`: app icons, Apple's App Store badge, and Inter subset to woff2 (SIL Open Font License)
 
 Preview locally with `python3 -m http.server --bind 127.0.0.1 8766` in this folder, then open http://127.0.0.1:8766.
-The App Store link is a placeholder until the app is live: search `TODO` in `index.html`.
+Every App Store link, the badges and "Get the app", goes to the live listing, [id6828487864](https://apps.apple.com/in/app/pointly-credit-card-rewards/id6828487864). The `apple-itunes-app` meta on each page shows Safari's Smart App Banner on iPhone.
